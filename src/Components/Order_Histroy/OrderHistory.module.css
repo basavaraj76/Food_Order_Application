@@ -1,0 +1,70 @@
+.container{
+    padding:30px;
+}
+
+
+.orderList{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+
+.card{
+
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    width:600px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.header{
+
+    display:flex;
+    justify-content:space-between;
+
+}
+
+
+
+.items p{
+
+    margin:8px 0;
+
+}
+
+
+
+.footer{
+
+    border-top:1px solid #ddd;
+    margin-top:15px;
+    padding-top:15px;
+
+}
+
+
+
+.status{
+
+    color:green;
+    margin-left:5px;
+
+}
+
+
+
+button{
+
+    background:#ff9800;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+
+}

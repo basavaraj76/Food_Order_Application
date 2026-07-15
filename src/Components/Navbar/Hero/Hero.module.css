@@ -1,0 +1,47 @@
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.left{
+    width: 50%;
+}
+
+.left h1{
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.left p{
+    font-size: 18px;
+    color: gray;
+    margin-bottom: 25px;
+}
+
+.left button{
+    padding: 14px 28px;
+    border: none;
+    background-color: orange;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.right{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.right img{
+    width: 420px;
+}
+.order:hover{
+    background-color: rgb(255, 111, 0);
+}

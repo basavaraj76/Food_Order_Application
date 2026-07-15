@@ -1,0 +1,148 @@
+.cart {
+    width: 340px;
+    min-height: 100vh;
+    background-color: #fff;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;   /* ⭐ IMPORTANT FIX */
+
+    box-shadow: -4px 0 20px rgba(0,0,0,0.08);
+}
+
+/* TITLE */
+.cart h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+/* ITEM CARD */
+.cartItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+
+    background: #fafafa;
+
+    transition: 0.2s;
+}
+
+.cartItem:hover {
+    background: #fff7e6;
+}
+
+/* TEXT */
+.cartItem h4 {
+    margin: 0;
+    font-size: 15px;
+}
+
+.cartItem p {
+    margin: 2px 0 0;
+    font-size: 13px;
+    color: gray;
+}
+
+/* QUANTITY */
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.quantity button {
+    width: 30px;
+    height: 30px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: orange;
+    color: white;
+
+    cursor: pointer;
+}
+
+/* TOTAL BOX */
+.total {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ORDER TYPE SECTION ⭐ FIXED SPACING */
+.orderTypeBox {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 14px;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background: #fafafa;
+}
+
+.orderTypeBox h4 {
+    margin: 0 0 5px 0;
+    font-size: 15px;
+}
+
+/* EACH OPTION */
+.orderTypeBox label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 8px;
+    border-radius: 8px;
+
+    background: white;
+    border: 1px solid #eee;
+
+    cursor: pointer;
+}
+
+/* RADIO */
+.orderTypeBox input[type="radio"] {
+    accent-color: orange;
+}
+
+/* EMPTY */
+.emptyCart {
+    text-align: center;
+    color: gray;
+    margin-top: 20px;
+}
+
+/* CHECKOUT BUTTON ⭐ SEPARATE SPACE */
+.checkout {
+    margin-top: 10px;
+
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, orange, #ff6f00);
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.checkout:hover {
+    transform: translateY(-2px);
+}

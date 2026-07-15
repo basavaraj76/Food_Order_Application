@@ -1,0 +1,16 @@
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 150px;
+    height: auto;
+}
+
+.logo h2{
+    color: #ea580c;
+    font-size: 28px;
+    font-weight: bold;
+}

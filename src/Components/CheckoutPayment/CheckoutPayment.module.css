@@ -1,0 +1,128 @@
+.overlay{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.5);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:1000;
+
+}
+
+
+
+.modal{
+
+    background:white;
+
+    width:350px;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+
+}
+
+
+
+.modal h2{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.option{
+
+    display:flex;
+
+    gap:10px;
+
+    margin:15px 0;
+
+    font-size:17px;
+
+}
+
+
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+
+
+.payButton{
+
+    padding:10px 25px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#28a745;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+
+.cancelButton{
+
+    padding:10px 25px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#dc3545;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+
+.payButton:hover{
+
+    opacity:0.8;
+
+}
+
+
+
+.cancelButton:hover{
+
+    opacity:0.8;
+
+}

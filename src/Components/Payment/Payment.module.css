@@ -1,0 +1,64 @@
+.container{
+
+    padding:30px;
+
+}
+
+
+.paymentList{
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+}
+
+
+
+.card{
+
+    width:600px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    border-bottom:1px solid #ddd;
+
+    padding-bottom:10px;
+
+}
+
+
+
+.details p{
+
+    margin:12px 0;
+
+}
+
+
+
+.success{
+
+    margin-left:8px;
+
+    color:green;
+
+    font-weight:bold;
+
+}
